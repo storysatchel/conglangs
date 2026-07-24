@@ -29,6 +29,9 @@ inflections:
   SUBJ:
   - - ^
     - ''
+  ADJ:
+  - - ^
+    - ''
   APP:
   - - ([aiu][^aeiou]*)a$
     - $1ira
@@ -130,6 +133,8 @@ inflections:
     - ganda
   - - ^ganda$
     - ganda
+  - - ^dare$
+    - dare
   - - ^
     - ri
   CL6:
@@ -305,6 +310,12 @@ inflections:
   POSS_3PL:
   - - ^
     - avo
+  POSS_2SG:
+  - - ^
+    - ako
+  POSSREI:
+  - - ^
+    - zvake
   PRES:
   - - ^
     - na
